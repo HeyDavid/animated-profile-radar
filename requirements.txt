@@ -1,0 +1,2 @@
+fonttools>=4.0
+cairosvg>=2.5
